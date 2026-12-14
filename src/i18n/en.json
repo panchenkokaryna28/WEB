@@ -1,0 +1,13 @@
+{
+  "home": {
+    "title": "Build Your IT Skills Online"
+  },
+  "courses": {
+    "title": "Our Courses",
+    "searchPlaceholder": "Course title"
+  },
+  "common": {
+    "apply": "Apply Filters",
+    "enroll": "Enroll"
+  }
+}

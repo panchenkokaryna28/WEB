@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Explore IT courses in web development, UI/UX design, data science and programming."
+    >
+    <title>Courses | Online IT Courses Catalog</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header">
+        <a class="header__brand" href="index.html"
+           aria-label="Online IT Courses Catalog — Home">
+            <span class="header__title">Online IT Courses Catalog ♡</span>
+            <span class="header__subtitle">Online Learning Platform ♡</span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a class="nav__link" href="index.html">Home</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="courses.html"
+                       aria-current="page">Courses</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="course-details.html">Course Details</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="enrollment.html">Enrollment</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header__actions">
+            <button class="header__icon-button" type="button"
+                    aria-label="Search">
+                <span aria-hidden="true">⌕</span>
+            </button>
+            <button class="header__icon-button" type="button"
+                    aria-label="Notifications">
+                <span aria-hidden="true">♧</span>
+            </button>
+            <button class="header__icon-button" type="button"
+                    aria-label="User profile">
+                <span aria-hidden="true">◎</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Courses Hero -->
+        <section class="courses-hero"
+                 aria-labelledby="courses-hero__title">
+            <div class="courses-hero__content">
+                <h1 class="courses-hero__title"
+                    id="courses-hero__title">
+                    Explore Our IT Courses ♡
+                </h1>
+
+                <p class="courses-hero__description">
+                    Find the right course, gain in-demand skills,
+                    and build your career in tech.
+                </p>
+
+                <form class="course-search"
+                      action="courses.html"
+                      method="get">
+                    <label class="course-search__label"
+                           for="course-search">
+                        Search for courses
+                    </label>
+
+                    <input
+                        class="course-search__input"
+                        id="course-search"
+                        name="q"
+                        type="search"
+                        placeholder="Search for courses..."
+                    >
+
+                    <button class="button button--primary" type="submit">
+                        Search
+                    </button>
+                </form>
+            </div>
+
+            <figure class="courses-hero__media">
+                <picture>
+                    <source
+                        media="(max-width: 767px)"
+                        srcset="assets/img/courses-hero-mobile.png"
+                    >
+                    <img
+                        class="courses-hero__image"
+                        src="assets/img/courses-hero-desktop.png"
+                        srcset="
+                            assets/img/courses-hero-mobile.png 312w,
+                            assets/img/courses-hero-desktop.png 773w
+                        "
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        width="773"
+                        height="281"
+                        alt="Illustration of online learning with a student and laptop"
+                        fetchpriority="high"
+                    >
+                </picture>
+            </figure>
+        </section>
+
+        <!-- Catalog -->
+        <div class="catalog">
+
+            <!-- Filters -->
+            <aside class="filters" aria-labelledby="filters__title">
+                <h2 class="filters__title" id="filters__title">
+                    Filters ♡
+                </h2>
+
+                <form class="filters__form"
+                      action="courses.html"
+                      method="get">
+
+                    <fieldset class="filters__group">
+                        <legend class="filters__legend">
+                            Categories
+                        </legend>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="category-all"
+                                   name="category"
+                                   type="radio"
+                                   value="all"
+                                   checked>
+                            <label for="category-all">
+                                All Courses (120)
+                            </label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="category-web"
+                                   name="category"
+                                   type="radio"
+                                   value="web-development">
+                            <label for="category-web">
+                                Web Development (32)
+                            </label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="category-design"
+                                   name="category"
+                                   type="radio"
+                                   value="ui-ux-design">
+                            <label for="category-design">
+                                UI/UX Design (24)
+                            </label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="category-data"
+                                   name="category"
+                                   type="radio"
+                                   value="data-science">
+                            <label for="category-data">
+                                Data Science (18)
+                            </label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="category-programming"
+                                   name="category"
+                                   type="radio"
+                                   value="programming">
+                            <label for="category-programming">
+                                Programming (28)
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="filters__group">
+                        <legend class="filters__legend">Level ♡</legend>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="level-beginner"
+                                   name="level"
+                                   type="checkbox"
+                                   value="beginner">
+                            <label for="level-beginner">Beginner</label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="level-intermediate"
+                                   name="level"
+                                   type="checkbox"
+                                   value="intermediate">
+                            <label for="level-intermediate">
+                                Intermediate
+                            </label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="level-advanced"
+                                   name="level"
+                                   type="checkbox"
+                                   value="advanced">
+                            <label for="level-advanced">Advanced</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="filters__group">
+                        <legend class="filters__legend">
+                            Duration ♡
+                        </legend>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="duration-short"
+                                   name="duration"
+                                   type="checkbox"
+                                   value="under-5">
+                            <label for="duration-short">
+                                &lt; 5 hours
+                            </label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="duration-medium"
+                                   name="duration"
+                                   type="checkbox"
+                                   value="5-20">
+                            <label for="duration-medium">
+                                5 – 20 hours
+                            </label>
+                        </div>
+
+                        <div class="filters__option">
+                            <input class="filters__checkbox"
+                                   id="duration-long"
+                                   name="duration"
+                                   type="checkbox"
+                                   value="over-20">
+                            <label for="duration-long">
+                                &gt; 20 hours
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <button class="button button--secondary"
+                            type="reset">
+                        ↻ Reset Filters
+                    </button>
+                </form>
+            </aside>
+
+            <!-- Course Results -->
+            <section class="course-results"
+                     aria-labelledby="course-results__title">
+
+                <div class="course-results__header">
+                    <h2 class="course-results__title"
+                        id="course-results__title">
+                        All Courses
+                        <span class="course-results__count">(120)</span>
+                    </h2>
+
+                    <form class="course-sort"
+                          action="courses.html"
+                          method="get">
+                        <label class="course-sort__label"
+                               for="sort-courses">
+                            Sort by:
+                        </label>
+
+                        <select class="course-sort__select"
+                                id="sort-courses"
+                                name="sort">
+                            <option value="popular">Popular</option>
+                            <option value="newest">Newest</option>
+                            <option value="rating">Highest Rating</option>
+                        </select>
+                    </form>
+                </div>
+
+                <ul class="course-list">
+
+                    <!-- Course 1 -->
+                    <li class="course-list__item">
+                        <article class="course-card">
+                            <a class="course-card__image-link"
+                               href="course-details.html">
+                                <picture>
+                                    <source
+                                        media="(max-width: 767px)"
+                                        srcset="assets/img/course-web-mobile.png"
+                                    >
+                                    <img
+                                        class="course-card__image"
+                                        src="assets/img/course-web-desktop.png"
+                                        srcset="
+                                            assets/img/course-web-mobile.png 152w,
+                                            assets/img/course-web-desktop.png 301w
+                                        "
+                                        sizes="(max-width: 767px) 152px, 301px"
+                                        width="301"
+                                        height="113"
+                                        alt=""
+                                        loading="lazy"
+                                    >
+                                </picture>
+                            </a>
+
+                            <p class="course-card__category">
+                                Web Development
+                            </p>
+                            <h3 class="course-card__title">
+                                <a href="course-details.html">
+                                    Complete Web Development Bootcamp
+                                </a>
+                            </h3>
+                            <p class="course-card__rating">
+                                <span aria-hidden="true">☆</span>
+                                <strong>4.9</strong> (3,250)
+                            </p>
+                            <p class="course-card__duration">
+                                ◷ 42 hours
+                            </p>
+                            <a class="button button--primary course-card__button"
+                               href="course-details.html">
+                                Enroll Now →
+                            </a>
+                        </article>
+                    </li>
+
+                    <!-- Course 2 -->
+                    <li class="course-list__item">
+                        <article class="course-card">
+                            <a class="course-card__image-link"
+                               href="course-details.html">
+                                <picture>
+                                    <source
+                                        media="(max-width: 767px)"
+                                        srcset="assets/img/course-design-mobile.png"
+                                    >
+                                    <img
+                                        class="course-card__image"
+                                        src="assets/img/course-design-desktop.png"
+                                        srcset="
+                                            assets/img/course-design-mobile.png 145w,
+                                            assets/img/course-design-desktop.png 297w
+                                        "
+                                        sizes="(max-width: 767px) 145px, 297px"
+                                        width="297"
+                                        height="112"
+                                        alt=""
+                                        loading="lazy"
+                                    >
+                                </picture>
+                            </a>
+
+                            <p class="course-card__category">
+                                UI/UX Design
+                            </p>
+                            <h3 class="course-card__title">
+                                <a href="course-details.html">
+                                    UI/UX Design with Figma
+                                </a>
+                            </h3>
+                            <p class="course-card__rating">
+                                <span aria-hidden="true">☆</span>
+                                <strong>4.8</strong> (1,980)
+                            </p>
+                            <p class="course-card__duration">
+                                ◷ 28 hours
+                            </p>
+                            <a class="button button--primary course-card__button"
+                               href="course-details.html">
+                                Enroll Now →
+                            </a>
+                        </article>
+                    </li>
+
+                    <!-- Course 3 -->
+                    <li class="course-list__item">
+                        <article class="course-card">
+                            <a class="course-card__image-link"
+                               href="course-details.html">
+                                <picture>
+                                    <source
+                                        media="(max-width: 767px)"
+                                        srcset="assets/img/course-data-mobile.png"
+                                    >
+                                    <img
+                                        class="course-card__image"
+                                        src="assets/img/course-data-desktop.png"
+                                        srcset="
+                                            assets/img/course-data-mobile.png 142w,
+                                            assets/img/course-data-desktop.png 270w
+                                        "
+                                        sizes="(max-width: 767px) 142px, 270px"
+                                        width="270"
+                                        height="135"
+                                        alt=""
+                                        loading="lazy"
+                                    >
+                                </picture>
+                            </a>
+
+                            <p class="course-card__category">
+                                Data Science
+                            </p>
+                            <h3 class="course-card__title">
+                                <a href="course-details.html">
+                                    Data Science Fundamentals with Python
+                                </a>
+                            </h3>
+                            <p class="course-card__rating">
+                                <span aria-hidden="true">☆</span>
+                                <strong>4.8</strong> (2,460)
+                            </p>
+                            <p class="course-card__duration">
+                                ◷ 36 hours
+                            </p>
+                            <a class="button button--primary course-card__button"
+                               href="course-details.html">
+                                Enroll Now →
+                            </a>
+                        </article>
+                    </li>
+
+                    <!-- Course 4 -->
+                    <li class="course-list__item">
+                        <article class="course-card">
+                            <a class="course-card__image-link"
+                               href="course-details.html">
+                                <picture>
+                                    <source
+                                        media="(max-width: 767px)"
+                                        srcset="assets/img/course-python-mobile.png"
+                                    >
+                                    <img
+                                        class="course-card__image"
+                                        src="assets/img/course-python-desktop.png"
+                                        srcset="
+                                            assets/img/course-python-mobile.png 142w,
+                                            assets/img/course-python-desktop.png 267w
+                                        "
+                                        sizes="(max-width: 767px) 142px, 267px"
+                                        width="267"
+                                        height="134"
+                                        alt=""
+                                        loading="lazy"
+                                    >
+                                </picture>
+                            </a>
+
+                            <p class="course-card__category">
+                                Programming
+                            </p>
+                            <h3 class="course-card__title">
+                                <a href="course-details.html">
+                                    Python for Beginners
+                                </a>
+                            </h3>
+                            <p class="course-card__rating">
+                                <span aria-hidden="true">☆</span>
+                                <strong>4.9</strong> (2,120)
+                            </p>
+                            <p class="course-card__duration">
+                                ◷ 20 hours
+                            </p>
+                            <a class="button button--primary course-card__button"
+                               href="course-details.html">
+                                Enroll Now →
+                            </a>
+                        </article>
+                    </li>
+
+                    <!-- Course 5 -->
+                    <li class="course-list__item">
+                        <article class="course-card">
+                            <a class="course-card__image-link"
+                               href="course-details.html">
+                                <picture>
+                                    <source
+                                        media="(max-width: 767px)"
+                                        srcset="assets/img/course-cpp-mobile.png"
+                                    >
+                                    <img
+                                        class="course-card__image"
+                                        src="assets/img/course-cpp-desktop.png"
+                                        srcset="
+                                            assets/img/course-cpp-mobile.png 142w,
+                                            assets/img/course-cpp-desktop.png 282w
+                                        "
+                                        sizes="(max-width: 767px) 142px, 282px"
+                                        width="282"
+                                        height="141"
+                                        alt=""
+                                        loading="lazy"
+                                    >
+                                </picture>
+                            </a>
+
+                            <p class="course-card__category">
+                                Programming
+                            </p>
+                            <h3 class="course-card__title">
+                                <a href="course-details.html">
+                                    C++ Essentials
+                                </a>
+                            </h3>
+                            <p class="course-card__rating">
+                                <span aria-hidden="true">☆</span>
+                                <strong>4.7</strong> (1,850)
+                            </p>
+                            <p class="course-card__duration">
+                                ◷ 24 hours
+                            </p>
+                            <a class="button button--primary course-card__button"
+                               href="course-details.html">
+                                Enroll Now →
+                            </a>
+                        </article>
+                    </li>
+
+                    <!-- Course 6 -->
+                    <li class="course-list__item">
+                        <article class="course-card">
+                            <a class="course-card__image-link"
+                               href="course-details.html">
+                                <picture>
+                                    <source
+                                        media="(max-width: 767px)"
+                                        srcset="assets/img/course-ai-mobile.png"
+                                    >
+                                    <img
+                                        class="course-card__image"
+                                        src="assets/img/course-ai-desktop.png"
+                                        srcset="
+                                            assets/img/course-ai-mobile.png 142w,
+                                            assets/img/course-ai-desktop.png 717w
+                                        "
+                                        sizes="(max-width: 767px) 142px, 30vw"
+                                        width="717"
+                                        height="269"
+                                        alt=""
+                                        loading="lazy"
+                                    >
+                                </picture>
+                            </a>
+
+                            <p class="course-card__category">
+                                Data Science
+                            </p>
+                            <h3 class="course-card__title">
+                                <a href="course-details.html">
+                                    Introduction to AI &amp; Machine Learning
+                                </a>
+                            </h3>
+                            <p class="course-card__rating">
+                                <span aria-hidden="true">☆</span>
+                                <strong>4.8</strong> (3,310)
+                            </p>
+                            <p class="course-card__duration">
+                                ◷ 46 hours
+                            </p>
+                            <a class="button button--primary course-card__button"
+                               href="course-details.html">
+                                Enroll Now →
+                            </a>
+                        </article>
+                    </li>
+
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <a class="footer__brand" href="index.html">
+            Online IT Courses Catalog ♡
+        </a>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+            <ul class="footer__list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html" aria-current="page">Courses</a></li>
+                <li><a href="course-details.html">Course Details</a></li>
+                <li><a href="enrollment.html">Enrollment</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">
+            &copy; 2026 Online IT Courses Catalog. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

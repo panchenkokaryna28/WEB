@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Learn IT skills online with expert instructors, practical courses and real projects."
+    >
+    <title>Home | Online IT Courses Catalog</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">
+        Skip to content
+    </a>
+
+    <header class="header">
+        <a class="header__brand" href="index.html"
+           aria-label="Online IT Courses Catalog — Home">
+            <span class="header__title">Online IT Courses Catalog ♡</span>
+            <span class="header__subtitle">Online Learning Platform ♡</span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a class="nav__link" href="index.html"
+                       aria-current="page">Home</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="courses.html">Courses</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="course-details.html">Course Details</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="enrollment.html">Enrollment</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header__actions">
+            <button class="header__icon-button" type="button"
+                    aria-label="Search">
+                <span aria-hidden="true">⌕</span>
+            </button>
+            <button class="header__icon-button" type="button"
+                    aria-label="Notifications">
+                <span aria-hidden="true">♧</span>
+            </button>
+            <button class="header__icon-button" type="button"
+                    aria-label="User profile">
+                <span aria-hidden="true">◎</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero -->
+        <section class="hero" aria-labelledby="hero__title">
+            <div class="hero__content">
+                <p class="hero__tag">
+                    Learn · Practice · Grow ♡
+                </p>
+
+                <h1 class="hero__title" id="hero__title">
+                    Build Your IT Skills Online ♡
+                </h1>
+
+                <p class="hero__description">
+                    Learn from industry experts, work on real projects,
+                    and grow your career in the tech world.
+                </p>
+
+                <div class="hero__actions">
+                    <a class="button button--primary" href="courses.html">
+                        Browse Courses →
+                    </a>
+                    <a class="button button--secondary"
+                       href="#why-choose-us">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+            <figure class="hero__media">
+                <picture>
+                    <source
+                        media="(max-width: 767px)"
+                        srcset="assets/img/hero-mobile.png"
+                    >
+                    <img
+                        class="hero__image"
+                        src="assets/img/hero-desktop.png"
+                        srcset="
+                            assets/img/hero-mobile.png 312w,
+                            assets/img/hero-desktop.png 811w
+                        "
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        width="811"
+                        height="302"
+                        alt="Student learning programming on a laptop"
+                        fetchpriority="high"
+                    >
+                </picture>
+            </figure>
+        </section>
+
+        <!-- Statistics -->
+        <section class="statistics"
+                 aria-label="Platform statistics">
+            <ul class="statistics__list">
+                <li class="statistics__item">
+                    <span class="statistics__icon" aria-hidden="true">♧</span>
+                    <p class="statistics__value">120+</p>
+                    <p class="statistics__label">Courses</p>
+                </li>
+
+                <li class="statistics__item">
+                    <span class="statistics__icon" aria-hidden="true">♙</span>
+                    <p class="statistics__value">50+</p>
+                    <p class="statistics__label">Instructors</p>
+                </li>
+
+                <li class="statistics__item">
+                    <span class="statistics__icon" aria-hidden="true">☆</span>
+                    <p class="statistics__value">4.8</p>
+                    <p class="statistics__label">Average Rating</p>
+                </li>
+
+                <li class="statistics__item">
+                    <span class="statistics__icon" aria-hidden="true">◎</span>
+                    <p class="statistics__value">10,000+</p>
+                    <p class="statistics__label">Students</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Popular Categories -->
+        <section class="categories"
+                 aria-labelledby="categories__title">
+            <div class="section-heading">
+                <h2 class="section-heading__title"
+                    id="categories__title">
+                    Popular Categories ♡
+                </h2>
+
+                <a class="section-heading__link" href="courses.html">
+                    View All Courses →
+                </a>
+            </div>
+
+            <ul class="categories__list">
+                <li class="categories__item">
+                    <article class="category-card">
+                        <span class="category-card__icon"
+                              aria-hidden="true">&lt;/&gt;</span>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">
+                                Web Development
+                            </h3>
+                            <p class="category-card__description">
+                                HTML, CSS, JavaScript
+                            </p>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="categories__item">
+                    <article class="category-card">
+                        <span class="category-card__icon"
+                              aria-hidden="true">◉</span>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">
+                                UI/UX Design
+                            </h3>
+                            <p class="category-card__description">
+                                Figma, Prototyping, UX
+                            </p>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="categories__item">
+                    <article class="category-card">
+                        <span class="category-card__icon"
+                              aria-hidden="true">▤</span>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">
+                                Data Science
+                            </h3>
+                            <p class="category-card__description">
+                                Python, Analysis, AI
+                            </p>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="categories__item">
+                    <article class="category-card">
+                        <span class="category-card__icon"
+                              aria-hidden="true">▣</span>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">
+                                Programming
+                            </h3>
+                            <p class="category-card__description">
+                                Python, C++, Java
+                            </p>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Testimonials and Benefits -->
+        <div class="home-bottom">
+
+            <section class="testimonials"
+                     aria-labelledby="testimonials__title">
+                <h2 class="section-heading__title"
+                    id="testimonials__title">
+                    What Our Students Say ♡
+                </h2>
+
+                <article class="testimonial-card">
+                    <picture class="testimonial-card__media">
+                        <source
+                            media="(max-width: 767px)"
+                            srcset="assets/img/student-anna-mobile.png"
+                        >
+                        <img
+                            class="testimonial-card__image"
+                            src="assets/img/student-anna-desktop.png"
+                            srcset="
+                                assets/img/student-anna-mobile.png 72w,
+                                assets/img/student-anna-desktop.png 86w
+                            "
+                            sizes="(max-width: 767px) 72px, 86px"
+                            width="86"
+                            height="87"
+                            alt="Anna K., course student"
+                            loading="lazy"
+                        >
+                    </picture>
+
+                    <div class="testimonial-card__content">
+                        <blockquote class="testimonial-card__quote">
+                            <p>
+                                "Great courses and amazing instructors!
+                                I improved my skills a lot and got my first IT job."
+                            </p>
+                        </blockquote>
+
+                        <p class="testimonial-card__author">Anna K.</p>
+
+                        <p class="testimonial-card__rating"
+                           aria-label="5 out of 5 stars">
+                            <span aria-hidden="true">★★★★★</span>
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="benefits"
+                     id="why-choose-us"
+                     aria-labelledby="benefits__title">
+                <h2 class="section-heading__title"
+                    id="benefits__title">
+                    Why Choose Us? ♡
+                </h2>
+
+                <ul class="benefits__list">
+                    <li class="benefits__item">
+                        <span class="benefits__icon"
+                              aria-hidden="true">♧</span>
+                        <div class="benefits__content">
+                            <h3 class="benefits__title">
+                                Expert Instructors
+                            </h3>
+                            <p class="benefits__description">
+                                Learn from industry professionals.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="benefits__item">
+                        <span class="benefits__icon"
+                              aria-hidden="true">▰</span>
+                        <div class="benefits__content">
+                            <h3 class="benefits__title">
+                                Practical Skills
+                            </h3>
+                            <p class="benefits__description">
+                                Real projects and hands-on practice.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="benefits__item">
+                        <span class="benefits__icon"
+                              aria-hidden="true">◷</span>
+                        <div class="benefits__content">
+                            <h3 class="benefits__title">
+                                Flexible Learning
+                            </h3>
+                            <p class="benefits__description">
+                                Study anytime, anywhere.
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <a class="footer__brand" href="index.html">
+            Online IT Courses Catalog ♡
+        </a>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+            <ul class="footer__list">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="course-details.html">Course Details</a></li>
+                <li><a href="enrollment.html">Enrollment</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">
+            &copy; 2026 Online IT Courses Catalog. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>
