@@ -37,8 +37,8 @@ jobs:
 
       - name: Upload build files
         uses: actions/upload-pages-artifact@v3
-     with:
-  path: src/dist
+        with:
+          path: src/dist
 
   deploy:
     environment:
