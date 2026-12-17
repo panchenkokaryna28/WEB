@@ -6,6 +6,7 @@ const projectRoot = dirname(fileURLToPath(import.meta.url));
 const sourceRoot = resolve(projectRoot, 'src');
 
 export default defineConfig({
+      base: '/WEB/',
   root: sourceRoot,
 
   build: {
