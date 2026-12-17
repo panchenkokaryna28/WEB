@@ -1,0 +1,25 @@
+@use "sass:color";
+// Перетворення пікселів у rem
+@function rem($pixels) {
+  @return ($pixels / 16) * 1rem;
+}
+
+// Отримання відступу за номером
+@function spacing($level) {
+  $spacing-scale: (
+    1: 4px,
+    2: 8px,
+    3: 16px,
+    4: 24px,
+    5: 32px,
+    6: 48px,
+    7: 64px
+  );
+
+  @return map-get($spacing-scale, $level);
+}
+
+// Обчислення контрастного кольору
+@function darken-color($color, $amount: 10%) {
+  @return color.adjust($color, $lightness: -$amount);
+}

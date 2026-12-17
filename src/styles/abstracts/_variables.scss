@@ -1,0 +1,72 @@
+// ========================================
+// COLORS
+// ========================================
+
+$color-primary: #FBCFE8;
+$color-primary-light: #FFF0F6;
+$color-primary-dark: #F472B6;
+
+$color-background: #FFF9FB;
+$color-surface: #FFFFFF;
+
+$color-text: #2D1F2F;
+$color-text-secondary: #777777;
+
+$color-border: #FBCFE8;
+$color-accent: #F472B6;
+
+$color-success: #78B98A;
+$color-error: #E57373;
+
+
+// ========================================
+// TYPOGRAPHY
+// ========================================
+
+$font-primary: 'Inter', sans-serif;
+
+$font-size-small: 12px;
+$font-size-base: 16px;
+$font-size-medium: 18px;
+$font-size-large: 24px;
+$font-size-title: 40px;
+
+
+// ========================================
+// SPACING
+// ========================================
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 48px;
+$spacing-3xl: 64px;
+
+
+// ========================================
+// BORDER RADIUS
+// ========================================
+
+$radius-small: 8px;
+$radius-medium: 12px;
+$radius-large: 20px;
+$radius-round: 50%;
+
+
+// ========================================
+// BREAKPOINTS
+// ========================================
+
+$breakpoint-mobile: 390px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1280px;
+
+
+// ========================================
+// CONTAINER
+// ========================================
+
+$container-width: 1440px;
+$container-padding: 24px;

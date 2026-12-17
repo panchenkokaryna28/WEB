@@ -1,0 +1,719 @@
+@use "../abstracts" as abs;
+
+// ========================================
+// HERO SECTION
+// ========================================
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  width: min(calc(100% - 100px), 1340px);
+  margin: 20px auto 0;
+  padding: 10px 20px;
+
+  &__content {
+    min-width: 0;
+  }
+
+  &__tag {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: abs.$color-accent;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  &__title {
+    max-width: 580px;
+    margin-bottom: 20px;
+    color: abs.$color-text;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.25;
+
+    span {
+      color: abs.$color-accent;
+    }
+  }
+
+  &__heart {
+    color: abs.$color-accent;
+  }
+
+  &__description {
+    max-width: 550px;
+    margin-bottom: 20px;
+    color: abs.$color-text-secondary;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+  }
+
+  &__media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+
+// ========================================
+// BUTTONS
+// ========================================
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50px;
+  padding: 12px 30px;
+  border: 2px solid abs.$color-accent;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+
+  &--primary {
+    background-color: abs.$color-accent;
+    color: #ffffff;
+
+    &:hover {
+      background-color: abs.$color-primary-dark;
+      transform: translateY(-2px);
+    }
+  }
+
+  &--secondary {
+    background-color: transparent;
+    color: abs.$color-accent;
+
+    &:hover {
+      background-color: abs.$color-primary-light;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+
+// ========================================
+// STATISTICS
+// ========================================
+
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: min(calc(100% - 100px), 1340px);
+  margin: 20px auto 0;
+  padding: 14px 0;
+  background-color: abs.$color-primary-light;
+  border: 1px solid abs.$color-border;
+  border-radius: 28px;
+  box-shadow: 0 5px 16px rgba(233, 169, 197, 0.08);
+
+  &__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    padding: 0 16px;
+    border-right: 1px solid abs.$color-border;
+
+    &:last-child {
+      border-right: none;
+    }
+  }
+
+  &__icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    color: abs.$color-accent;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  &__icon--filled {
+    fill: currentColor;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__value {
+    color: abs.$color-text;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  &__label {
+    color: abs.$color-text-secondary;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+
+
+// ========================================
+// POPULAR CATEGORIES
+// ========================================
+
+.categories {
+  width: min(calc(100% - 100px), 1340px);
+  margin: 36px auto 0;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+  }
+}
+
+
+// ========================================
+// SECTION HEADING
+// ========================================
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  &__title {
+    margin-bottom: 0;
+    color: abs.$color-text;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__link {
+    color: abs.$color-accent;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: abs.$color-primary-dark;
+    }
+  }
+}
+
+
+// ========================================
+// CATEGORY CARD
+// ========================================
+
+.category-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  min-height: 104px;
+  padding: 18px 20px;
+  background-color: abs.$color-primary-light;
+  border: 1px solid abs.$color-border;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: transform 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    border-color: abs.$color-accent;
+    box-shadow: 0 6px 18px rgba(233, 169, 197, 0.16);
+  }
+
+  &__icon {
+    display: block;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    color: abs.$color-accent;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  &__icon--filled {
+    fill: currentColor;
+  }
+
+  &__content {
+    min-width: 0;
+  }
+
+  &__title {
+    margin-bottom: 5px;
+    color: abs.$color-text;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__description {
+    margin-bottom: 0;
+    color: abs.$color-text-secondary;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+}
+
+
+// ========================================
+// TESTIMONIALS AND BENEFITS
+// ========================================
+
+.home-bottom {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+  width: min(calc(100% - 100px), 1340px);
+  margin: 36px auto 40px;
+}
+
+
+// ========================================
+// TESTIMONIALS
+// ========================================
+
+.testimonials {
+  min-width: 0;
+  padding-right: 28px;
+  border-right: 1px solid abs.$color-border;
+}
+
+.testimonial-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 170px;
+  margin-top: 28px;
+  padding: 24px;
+  background-color: abs.$color-surface;
+  border: 1px solid abs.$color-border;
+  border-radius: 20px;
+  box-shadow: 0 4px 14px rgba(233, 169, 197, 0.08);
+
+  &__image {
+    display: block;
+    flex-shrink: 0;
+    width: 86px;
+    height: 86px;
+    margin: 0;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__content {
+    min-width: 0;
+  }
+
+  &__quote {
+    margin-bottom: 8px;
+    color: abs.$color-text;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &__author {
+    color: abs.$color-text;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  &__rating {
+    color: abs.$color-accent;
+    font-size: 24px;
+    letter-spacing: 2px;
+    line-height: 1;
+  }
+}
+
+
+// ========================================
+// WHY CHOOSE US
+// ========================================
+
+.benefits {
+  min-width: 0;
+  padding-left: 28px;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    margin-top: 42px;
+  }
+
+  &__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    min-height: 120px;
+    padding: 12px 14px;
+    border-right: 1px solid abs.$color-border;
+
+    &:last-child {
+      border-right: none;
+    }
+  }
+
+  &__icon {
+    display: block;
+    width: 44px;
+    height: 52px;
+    flex-shrink: 0;
+    color: abs.$color-accent;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  &__icon--filled {
+    fill: currentColor;
+    stroke: currentColor;
+  }
+
+  &__content {
+    min-width: 0;
+  }
+
+  &__title {
+    margin-bottom: 5px;
+    color: abs.$color-text;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__description {
+    margin-bottom: 0;
+    color: abs.$color-text-secondary;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+}
+
+
+// ========================================
+// TABLET — 768px
+// ========================================
+
+@media (max-width: 1024px) {
+
+  .hero {
+    width: calc(100% - 48px);
+    gap: 24px;
+
+    &__title {
+      font-size: 34px;
+    }
+
+    &__image {
+      max-width: 500px;
+    }
+  }
+
+  .statistics,
+  .categories,
+  .home-bottom {
+    width: calc(100% - 48px);
+  }
+
+  .categories {
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .home-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials {
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .benefits {
+    padding-left: 0;
+
+    &__item {
+      gap: 10px;
+      padding: 10px 8px;
+    }
+
+    &__title {
+      font-size: 15px;
+    }
+
+    &__description {
+      font-size: 14px;
+    }
+  }
+}
+
+
+// ========================================
+// MOBILE — 767px
+// ========================================
+
+@media (max-width: 767px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+    width: calc(100% - 32px);
+    gap: 20px;
+    padding: 20px 0;
+
+    &__content {
+      text-align: center;
+    }
+
+    &__tag {
+      margin-bottom: 14px;
+    }
+
+    &__title {
+      max-width: 100%;
+      font-size: 32px;
+    }
+
+    &__description {
+      margin-right: auto;
+      margin-left: auto;
+      font-size: 15px;
+    }
+
+    &__actions {
+      justify-content: center;
+    }
+
+    &__image {
+      max-width: 420px;
+    }
+  }
+
+  .button {
+    min-height: 46px;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .statistics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: calc(100% - 32px);
+    gap: 0;
+    padding: 8px 0;
+
+    &__item {
+      min-height: 90px;
+      padding: 10px;
+      gap: 10px;
+
+      &:nth-child(2) {
+        border-right: none;
+      }
+
+      &:nth-child(-n + 2) {
+        border-bottom: 1px solid abs.$color-border;
+      }
+    }
+
+    &__icon {
+      width: 30px;
+      height: 30px;
+    }
+
+    &__value {
+      font-size: 19px;
+    }
+
+    &__label {
+      font-size: 12px;
+    }
+  }
+
+  .categories,
+  .home-bottom {
+    width: calc(100% - 32px);
+  }
+
+  .categories {
+    margin-top: 32px;
+
+    &__list {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+
+    &__title {
+      font-size: 22px;
+    }
+  }
+
+  .category-card {
+    min-height: 90px;
+    padding: 12px;
+
+    &__icon {
+      width: 42px;
+      height: 42px;
+    }
+
+    &__title {
+      font-size: 16px;
+    }
+
+    &__description {
+      font-size: 14px;
+    }
+  }
+
+  .home-bottom {
+    gap: 32px;
+    margin-top: 32px;
+  }
+
+  .testimonial-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px;
+
+    &__image {
+      width: 68px;
+      height: 68px;
+    }
+
+    &__quote {
+      font-size: 14px;
+    }
+
+    &__author {
+      font-size: 17px;
+    }
+
+    &__rating {
+      font-size: 19px;
+    }
+  }
+
+  .benefits {
+    &__list {
+      grid-template-columns: 1fr;
+      margin-top: 20px;
+    }
+
+    &__item {
+      justify-content: flex-start;
+      min-height: 80px;
+      padding: 12px 0;
+      border-right: none;
+      border-bottom: 1px solid abs.$color-border;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    &__icon {
+      width: 40px;
+      height: 40px;
+    }
+
+    &__title {
+      font-size: 16px;
+    }
+
+    &__description {
+      font-size: 14px;
+    }
+  }
+}
+
+
+// ========================================
+// SMALL MOBILE — 390px
+// ========================================
+
+@media (max-width: 390px) {
+
+  .hero {
+    &__title {
+      font-size: 28px;
+    }
+
+    &__actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  .statistics {
+    &__item {
+      gap: 6px;
+      padding: 8px;
+    }
+
+    &__value {
+      font-size: 17px;
+    }
+  }
+
+  .section-heading {
+    &__title {
+      font-size: 20px;
+    }
+  }
+}

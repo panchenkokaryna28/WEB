@@ -1,0 +1,67 @@
+@use "../abstracts" as *;
+
+body {
+  background-color: $color-background;
+  color: $color-text;
+}
+
+.container {
+  width: 100%;
+  max-width: $container-width;
+  margin-inline: auto;
+  padding-inline: $container-padding;
+}
+
+main {
+  width: 100%;
+  padding-inline: $container-padding;
+}
+
+@media (min-width: 1280px) {
+  main {
+    padding-inline: 40px;
+  }
+}
+
+section {
+  padding-top: $spacing-2xl;
+  padding-bottom: $spacing-2xl;
+}
+
+img {
+  border-radius: $radius-medium;
+}
+
+a {
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: $color-accent;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 3px;
+  }
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid $color-accent;
+  outline-offset: 3px;
+}
+
+@include tablet {
+  .container {
+    padding: 0 $spacing-md;
+  }
+}
+
+@include mobile {
+  section {
+    padding-top: $spacing-lg;
+    padding-bottom: $spacing-lg;
+  }
+}

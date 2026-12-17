@@ -3,453 +3,417 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta
-        name="description"
-        content="Explore the Complete Web Development Bootcamp, learn practical web development skills and enroll online."
-    >
-    <title>Complete Web Development Bootcamp | Online IT Courses Catalog</title>
 
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Course",
-        "name": "Complete Web Development Bootcamp",
-        "description": "Learn to build modern, responsive websites and web applications from scratch. This course covers HTML, CSS, JavaScript, and popular tools used in real-world development.",
-        "provider": {
-            "@type": "Organization",
-            "name": "Online IT Courses Catalog"
-        },
-        "educationalLevel": "Beginner",
-        "timeRequired": "PT42H",
-        "inLanguage": "en"
-    }
-    </script>
+    <title>Course Details | Online IT Courses Catalog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles/main.scss">
 </head>
 
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<body class="course-details-page">
 
-    <header class="header">
-        <a class="header__brand" href="index.html"
-           aria-label="Online IT Courses Catalog — Home">
-            <span class="header__title">Online IT Courses Catalog ♡</span>
-            <span class="header__subtitle">Online Learning Platform ♡</span>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header__container">
+
+        <a class="header__brand" href="index.html">
+            <span class="header__logo">
+                Online <span>IT</span> Courses Catalog ♡
+            </span>
+
+            <span class="header__subtitle">
+                Online Learning Platform ♡
+            </span>
         </a>
 
-        <nav class="nav" aria-label="Main navigation">
-            <ul class="nav__list">
-                <li class="nav__item">
-                    <a class="nav__link" href="index.html">Home</a>
+        <nav class="navigation" aria-label="Main navigation">
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="navigation__link" href="index.html">Home</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="courses.html">Courses</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="courses.html">Courses</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="course-details.html"
-                       aria-current="page">Course Details</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link navigation__link--active"
+                       href="course-details.html">
+                        Course Details
+                    </a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="enrollment.html">Enrollment</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="enrollment.html">Enrollment</a>
                 </li>
             </ul>
         </nav>
 
         <div class="header__actions">
-            <button class="header__icon-button" type="button"
-                    aria-label="Search">
-                <span aria-hidden="true">⌕</span>
+
+            <button class="header__icon-button" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="7.2"></circle>
+                    <path d="m16 16 5 5"></path>
+                </svg>
             </button>
-            <button class="header__icon-button" type="button"
-                    aria-label="Notifications">
-                <span aria-hidden="true">♧</span>
+
+            <button class="header__icon-button" type="button" aria-label="Notifications">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"></path>
+                    <path d="M10 21h4"></path>
+                </svg>
             </button>
-            <button class="header__icon-button" type="button"
-                    aria-label="User profile">
-                <span aria-hidden="true">◎</span>
+
+            <button class="header__icon-button" type="button" aria-label="User profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <circle cx="12" cy="9" r="3"></circle>
+                    <path d="M6.5 19c.8-3 2.7-4.5 5.5-4.5s4.7 1.5 5.5 4.5"></path>
+                </svg>
             </button>
+
         </div>
-    </header>
+    </div>
+</header>
 
-    <main id="main">
-        <article class="course-detail">
 
-            <!-- Course Hero -->
-            <header class="course-detail__hero">
-                <figure class="course-detail__media">
-                    <picture>
-                        <source
-                            media="(max-width: 767px)"
-                            srcset="assets/img/course-detail-mobile.png"
-                        >
-                        <img
-                            class="course-detail__image"
-                            src="assets/img/course-ai-desktop.png"
-                            srcset="
-                                assets/img/course-detail-mobile.png 294w,
-                                assets/img/course-ai-desktop.png 717w
-                            "
-                            sizes="(max-width: 767px) 100vw, 50vw"
-                            width="717"
-                            height="269"
-                            alt="Illustration of a cat, books and a laptop for web development learning"
-                            fetchpriority="high"
-                        >
-                    </picture>
-                </figure>
+<main id="main" class="course-details">
 
-                <div class="course-detail__intro">
-                    <p class="course-detail__category">
-                        Web Development
-                    </p>
+    <!-- COURSE HERO -->
+    <section class="course-hero">
 
-                    <h1 class="course-detail__title">
-                        Complete Web Development Bootcamp
-                    </h1>
+        <div class="course-hero__image-wrapper">
+            <img
+                class="course-hero__image"
+                src="./assets/img/course-web-desktop.png"
+                alt="Web development illustration with a laptop and a cat"
+            >
+        </div>
 
-                    <dl class="course-meta">
-                        <div class="course-meta__item">
-                            <dt>Rating</dt>
-                            <dd>
-                                <span aria-hidden="true">☆</span>
-                                4.9 (3,250 reviews)
-                            </dd>
-                        </div>
+        <div class="course-hero__content">
 
-                        <div class="course-meta__item">
-                            <dt>Duration</dt>
-                            <dd>42 hours</dd>
-                        </div>
+            <span class="course-hero__category">
+                Web Development
+            </span>
 
-                        <div class="course-meta__item">
-                            <dt>Level</dt>
-                            <dd>Beginner</dd>
-                        </div>
-                    </dl>
+            <h1 class="course-hero__title">
+                Complete Web Development Bootcamp
+            </h1>
 
-                    <p class="course-detail__description">
-                        Learn to build modern, responsive websites and web
-                        applications from scratch. This course covers HTML,
-                        CSS, JavaScript, and popular tools used in real-world
-                        development.
-                    </p>
+            <div class="course-hero__meta">
 
-                    <div class="course-detail__actions">
-                        <a class="button button--primary"
-                           href="enrollment.html">
-                            Enroll Now →
-                        </a>
+                <span class="course-hero__rating">
+                    ★ 4.9 <small>(3,250) reviews</small>
+                </span>
 
-                        <button class="button button--secondary"
-                                type="button">
-                            Add to Favorites ♡
-                        </button>
-                    </div>
-                </div>
-            </header>
+                <span>◷ 42 hours</span>
 
-            <!-- Course Navigation -->
-            <nav class="course-tabs" aria-label="Course sections">
-                <ul class="course-tabs__list">
-                    <li>
-                        <a class="course-tabs__link"
-                           href="#overview"
-                           aria-current="location">
-                            Overview
-                        </a>
-                    </li>
-                    <li>
-                        <a class="course-tabs__link" href="#curriculum">
-                            Curriculum
-                        </a>
-                    </li>
-                    <li>
-                        <a class="course-tabs__link" href="#instructor">
-                            Instructor
-                        </a>
-                    </li>
-                    <li>
-                        <a class="course-tabs__link" href="#reviews">
-                            Reviews (3,250)
-                        </a>
-                    </li>
-                </ul>
-            </nav>
+                <span>Beginner</span>
 
-            <!-- Main Content -->
-            <div class="course-detail__layout">
-                <div class="course-detail__content">
-
-                    <!-- Overview -->
-                    <section class="course-section"
-                             id="overview"
-                             aria-labelledby="overview__title">
-                        <h2 class="course-section__title"
-                            id="overview__title">
-                            What You'll Learn
-                        </h2>
-
-                        <div class="learning-content">
-                            <ul class="learning-content__list">
-                                <li>
-                                    Build responsive websites with HTML and CSS
-                                </li>
-                                <li>
-                                    Add interactivity with JavaScript
-                                </li>
-                                <li>
-                                    Work with Git and GitHub
-                                </li>
-                                <li>
-                                    Deploy your projects online
-                                </li>
-                            </ul>
-
-                            <figure class="learning-content__media">
-                                <img
-                                    class="learning-content__image"
-                                    src="assets/img/learning-preview.png"
-                                    width="254"
-                                    height="170"
-                                    alt="Preview of a website project created during the course"
-                                    loading="lazy"
-                                >
-                            </figure>
-                        </div>
-                    </section>
-
-                    <!-- Curriculum -->
-                    <section class="course-section"
-                             id="curriculum"
-                             aria-labelledby="curriculum__title">
-                        <h2 class="course-section__title"
-                            id="curriculum__title">
-                            Curriculum
-                        </h2>
-
-                        <ol class="curriculum__list">
-                            <li class="curriculum__item">
-                                <h3>HTML and Web Fundamentals</h3>
-                                <p>
-                                    Learn the structure of web pages and semantic HTML.
-                                </p>
-                            </li>
-
-                            <li class="curriculum__item">
-                                <h3>CSS and Responsive Design</h3>
-                                <p>
-                                    Build layouts and responsive user interfaces.
-                                </p>
-                            </li>
-
-                            <li class="curriculum__item">
-                                <h3>JavaScript Fundamentals</h3>
-                                <p>
-                                    Learn programming basics and add interactivity.
-                                </p>
-                            </li>
-
-                            <li class="curriculum__item">
-                                <h3>Git, GitHub and Deployment</h3>
-                                <p>
-                                    Manage your projects and publish websites online.
-                                </p>
-                            </li>
-                        </ol>
-                    </section>
-
-                    <!-- Description -->
-                    <section class="course-section"
-                             aria-labelledby="description__title">
-                        <h2 class="course-section__title"
-                            id="description__title">
-                            Course Description
-                        </h2>
-
-                        <p>
-                            This comprehensive bootcamp is designed for anyone
-                            who wants to become a web developer. You will learn
-                            the core technologies of web development, practice
-                            by building real projects, and gain the skills needed
-                            to create modern, user-friendly web applications.
-                        </p>
-                    </section>
-
-                    <!-- Instructor -->
-                    <section class="course-section instructor"
-                             id="instructor"
-                             aria-labelledby="instructor__title">
-                        <h2 class="course-section__title"
-                            id="instructor__title">
-                            Instructor
-                        </h2>
-
-                        <div class="instructor__content">
-                            <picture>
-                                <source
-                                    media="(max-width: 767px)"
-                                    srcset="assets/img/reviewer-anna-mobile.png"
-                                >
-                                <img
-                                    class="instructor__image"
-                                    src="assets/img/reviewer-anna-desktop.png"
-                                    srcset="
-                                        assets/img/reviewer-anna-mobile.png 100w,
-                                        assets/img/reviewer-anna-desktop.png 141w
-                                    "
-                                    sizes="(max-width: 767px) 100px, 141px"
-                                    width="141"
-                                    height="141"
-                                    alt="Anna Kovalenko, senior web developer and course instructor"
-                                    loading="lazy"
-                                >
-                            </picture>
-
-                            <div class="instructor__info">
-                                <h3 class="instructor__name">
-                                    Anna Kovalenko
-                                </h3>
-
-                                <p class="instructor__position">
-                                    Senior Web Developer
-                                </p>
-
-                                <p class="instructor__description">
-                                    5+ years of experience in web development.
-                                    Specializes in front-end technologies,
-                                    UI/UX, and mentoring junior developers.
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- Reviews -->
-                    <section class="course-section reviews"
-                             id="reviews"
-                             aria-labelledby="reviews__title">
-                        <h2 class="course-section__title"
-                            id="reviews__title">
-                            Student Reviews
-                        </h2>
-
-                        <article class="review-card">
-                            <picture>
-                                <source
-                                    media="(max-width: 767px)"
-                                    srcset="assets/img/reviewer-vladyslav-mobile.png"
-                                >
-                                <img
-                                    class="review-card__avatar"
-                                    src="assets/img/reviewer-vladyslav-desktop.png"
-                                    srcset="
-                                        assets/img/reviewer-vladyslav-mobile.png 48w,
-                                        assets/img/reviewer-vladyslav-desktop.png 57w
-                                    "
-                                    sizes="(max-width: 767px) 48px, 57px"
-                                    width="57"
-                                    height="57"
-                                    alt="Vladyslav, course student"
-                                    loading="lazy"
-                                >
-                            </picture>
-
-                            <div class="review-card__content">
-                                <h3 class="review-card__author">
-                                    Vladyslav
-                                </h3>
-
-                                <p class="review-card__rating"
-                                   aria-label="5 out of 5 stars">
-                                    <span aria-hidden="true">★★★★★</span>
-                                    5.0
-                                </p>
-
-                                <blockquote class="review-card__quote">
-                                    <p>
-                                        A very practical and well-structured
-                                        course! The projects are interesting,
-                                        and the explanations are clear.
-                                        Highly recommend!
-                                    </p>
-                                </blockquote>
-                            </div>
-                        </article>
-                    </section>
-                </div>
-
-                <!-- Sidebar -->
-                <aside class="course-sidebar"
-                       aria-labelledby="course-sidebar__title">
-                    <h2 class="course-sidebar__title"
-                        id="course-sidebar__title">
-                        This Course Includes
-                    </h2>
-
-                    <ul class="course-sidebar__features">
-                        <li>Video lessons (42 hours)</li>
-                        <li>Practice projects (5)</li>
-                        <li>Downloadable resources</li>
-                        <li>Certificate of completion</li>
-                        <li>Lifetime access</li>
-                    </ul>
-
-                    <table class="course-specifications">
-                        <caption>Course specifications</caption>
-                        <tbody>
-                            <tr>
-                                <th scope="row">Level</th>
-                                <td>Beginner</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Duration</th>
-                                <td>42 hours</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Projects</th>
-                                <td>5</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Language</th>
-                                <td>English</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <div class="course-price">
-                        <p class="course-price__current">$49.99</p>
-                        <p class="course-price__old">$69.99</p>
-                        <p class="course-price__discount">-29%</p>
-                    </div>
-
-                    <a class="button button--primary course-sidebar__button"
-                       href="enrollment.html">
-                        Enroll Now →
-                    </a>
-                </aside>
             </div>
-        </article>
-    </main>
 
-    <footer class="footer">
-        <a class="footer__brand" href="index.html">
-            Online IT Courses Catalog ♡
+            <p class="course-hero__description">
+                Learn to build modern, responsive websites and web applications
+                from scratch. This course covers HTML, CSS, JavaScript,
+                and popular tools used in real-world development.
+            </p>
+
+            <div class="course-hero__actions">
+
+                <a class="course-button course-button--primary"
+                   href="enrollment.html">
+                    Enroll Now →
+                </a>
+
+                <button class="course-button course-button--secondary"
+                        type="button">
+                    Add to Favorites ♡
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- COURSE NAVIGATION -->
+    <nav class="course-tabs" aria-label="Course sections">
+
+        <a href="#overview" class="course-tabs__link course-tabs__link--active">
+            Overview
         </a>
 
-        <nav class="footer__nav" aria-label="Footer navigation">
-            <ul class="footer__list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li>
-                    <a href="course-details.html" aria-current="page">
-                        Course Details
-                    </a>
-                </li>
-                <li><a href="enrollment.html">Enrollment</a></li>
-            </ul>
-        </nav>
+        <a href="#curriculum" class="course-tabs__link">
+            Curriculum
+        </a>
 
-        <p class="footer__copyright">
-            &copy; 2026 Online IT Courses Catalog. All rights reserved.
-        </p>
-    </footer>
+        <a href="#instructor" class="course-tabs__link">
+            Instructor
+        </a>
+
+        <a href="#reviews" class="course-tabs__link">
+            Reviews (3,250)
+        </a>
+
+    </nav>
+
+
+    <!-- COURSE CONTENT -->
+    <div class="course-details__layout">
+
+        <div class="course-details__main">
+
+            <!-- WHAT YOU WILL LEARN -->
+            <section class="learning-card" id="overview">
+
+                <div class="learning-card__content">
+
+                    <div class="learning-card__heading">
+
+                        <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="8"></circle>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="m16 8 5-5"></path>
+                            <path d="M16 3h5v5"></path>
+                        </svg>
+
+                        <h2>What You'll Learn</h2>
+
+                    </div>
+
+                    <ul class="learning-card__list">
+                        <li>Build responsive websites with HTML and CSS</li>
+                        <li>Add interactivity with JavaScript</li>
+                        <li>Work with Git and GitHub</li>
+                        <li>Deploy your projects online</li>
+                    </ul>
+
+                </div>
+
+                <img
+                    class="learning-card__image"
+                    src="./assets/img/learning-preview.png"
+                    alt="Learning illustration"
+                >
+
+            </section>
+
+
+            <!-- COURSE DESCRIPTION -->
+            <section class="description-card" id="curriculum">
+
+                <div class="description-card__heading">
+
+                    <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 4.5A3.5 3.5 0 0 1 7.5 1H20v19H7.5A3.5 3.5 0 0 0 4 23Z"></path>
+                        <path d="M4 4.5V23"></path>
+                        <path d="M8 6h8"></path>
+                    </svg>
+
+                    <h2>Course Description</h2>
+
+                </div>
+
+                <p>
+                    This comprehensive bootcamp is designed for anyone who wants
+                    to become a web developer. You will learn the core technologies
+                    of web development, practice by building real projects,
+                    and gain the skills needed to create modern, user-friendly
+                    web applications.
+                </p>
+
+            </section>
+
+
+            <!-- BOTTOM CARDS -->
+            <div class="course-details__bottom">
+
+                <!-- INSTRUCTOR -->
+                <section class="instructor-card" id="instructor">
+
+                    <div class="instructor-card__heading">
+
+                        <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="8" r="4"></circle>
+                            <path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path>
+                        </svg>
+
+                        <h2>Instructor</h2>
+
+                    </div>
+
+                    <div class="instructor-card__content">
+
+                        <img
+                            class="instructor-card__photo"
+                            src="./assets/img/reviewer-anna-desktop.png"
+                            alt="Anna Kovalenko"
+                        >
+
+                        <div class="instructor-card__info">
+
+                            <h3>Anna Kovalenko</h3>
+
+                            <span class="instructor-card__role">
+                                Senior Web Developer
+                            </span>
+
+                            <p>
+                                5+ years of experience in web development.
+                                Specializes in front-end technologies, UI/UX,
+                                and mentoring junior developers.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- STUDENT REVIEWS -->
+                <section class="reviews-card" id="reviews">
+
+                    <div class="reviews-card__heading">
+
+                        <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m12 2 3 7 7 .5-5.5 4.5 2 7-6.5-4-6.5 4 2-7L2 9.5 9 9Z"></path>
+                        </svg>
+
+                        <h2>Student Reviews</h2>
+
+                    </div>
+
+                    <div class="reviews-card__content">
+
+                        <img
+                            class="reviews-card__photo"
+                            src="./assets/img/reviewer-vladyslav-desktop.png"
+                            alt="Vladyslav P."
+                        >
+
+                        <div class="reviews-card__text">
+
+                            <h3>Vladyslav P.</h3>
+
+                            <div class="reviews-card__rating">
+                                ★★★★★ <small>5.0</small>
+                            </div>
+
+                            <p>
+                                A very practical and well-structured course!
+                                The projects are interesting, and the explanations
+                                are clear. Highly recommend!
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="reviews-card__dots">
+                        <span class="reviews-card__dot reviews-card__dot--active"></span>
+                        <span class="reviews-card__dot"></span>
+                        <span class="reviews-card__dot"></span>
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+
+        <!-- SIDEBAR -->
+        <aside class="course-sidebar">
+
+            <div class="course-sidebar__heading">
+
+                <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m12 2 10 5-10 5L2 7Z"></path>
+                    <path d="m2 12 10 5 10-5"></path>
+                    <path d="m2 17 10 5 10-5"></path>
+                </svg>
+
+                <h2>This Course Includes</h2>
+
+            </div>
+
+            <ul class="course-sidebar__list">
+
+                <li>
+                    <span>▷</span>
+                    Video lessons (42 hours)
+                </li>
+
+                <li>
+                    <span>▤</span>
+                    Practice projects (5)
+                </li>
+
+                <li>
+                    <span>↓</span>
+                    Downloadable resources
+                </li>
+
+                <li>
+                    <span>♙</span>
+                    Certificate of completion
+                </li>
+
+                <li>
+                    <span>♡</span>
+                    Lifetime access
+                </li>
+
+            </ul>
+
+            <div class="course-sidebar__price">
+
+                <strong>$49.99</strong>
+
+                <del>$69.99</del>
+
+                <span>-29%</span>
+
+            </div>
+
+            <a href="enrollment.html"
+               class="course-button course-button--primary course-sidebar__button">
+                Enroll Now →
+            </a>
+
+        </aside>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a class="footer__brand" href="index.html">
+        Online IT Courses Catalog ♡
+    </a>
+
+    <nav class="footer__navigation" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="course-details.html">Course Details</a>
+        <a href="enrollment.html">Enrollment</a>
+    </nav>
+
+    <p class="footer__copyright">
+        © 2026 Online IT Courses Catalog. All rights reserved.
+    </p>
+
+</footer>
+
 </body>
 </html>

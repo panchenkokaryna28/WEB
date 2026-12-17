@@ -3,336 +3,408 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta
-        name="description"
-        content="Learn IT skills online with expert instructors, practical courses and real projects."
-    >
-    <title>Home | Online IT Courses Catalog</title>
+    <meta name="description" content="Online IT Courses Catalog">
+
+    <title>Online IT Courses Catalog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles/main.scss">
 </head>
 
 <body>
-    <a class="skip-link" href="#main">
-        Skip to content
-    </a>
 
-    <header class="header">
-        <a class="header__brand" href="index.html"
-           aria-label="Online IT Courses Catalog — Home">
-            <span class="header__title">Online IT Courses Catalog ♡</span>
-            <span class="header__subtitle">Online Learning Platform ♡</span>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header__container">
+
+        <a class="header__brand" href="index.html">
+            <span class="header__logo">
+                Online <span>IT</span> Courses Catalog ♡
+            </span>
+
+            <span class="header__subtitle">
+                Online Learning Platform ♡
+            </span>
         </a>
 
-        <nav class="nav" aria-label="Main navigation">
-            <ul class="nav__list">
-                <li class="nav__item">
-                    <a class="nav__link" href="index.html"
-                       aria-current="page">Home</a>
+        <nav class="navigation" aria-label="Main navigation">
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="navigation__link navigation__link--active" href="index.html">Home</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="courses.html">Courses</a>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="courses.html">Courses</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="course-details.html">Course Details</a>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="course-details.html">Course Details</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="enrollment.html">Enrollment</a>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="enrollment.html">Enrollment</a>
                 </li>
             </ul>
         </nav>
 
         <div class="header__actions">
-            <button class="header__icon-button" type="button"
-                    aria-label="Search">
-                <span aria-hidden="true">⌕</span>
+
+            <!-- Search -->
+            <button class="header__icon-button" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="7.2"/>
+                    <path d="m16 16 5 5"/>
+                </svg>
             </button>
-            <button class="header__icon-button" type="button"
-                    aria-label="Notifications">
-                <span aria-hidden="true">♧</span>
+
+            <!-- Notifications -->
+            <button class="header__icon-button" type="button" aria-label="Notifications">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                    <path d="M10 21h4"/>
+                </svg>
             </button>
-            <button class="header__icon-button" type="button"
-                    aria-label="User profile">
-                <span aria-hidden="true">◎</span>
+
+            <!-- User -->
+            <button class="header__icon-button" type="button" aria-label="User profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <circle cx="12" cy="9" r="3"/>
+                    <path d="M5.5 19a7 7 0 0 1 13 0"/>
+                </svg>
             </button>
+
         </div>
-    </header>
+    </div>
+</header>
 
-    <main id="main">
 
-        <!-- Hero -->
-        <section class="hero" aria-labelledby="hero__title">
-            <div class="hero__content">
-                <p class="hero__tag">
-                    Learn · Practice · Grow ♡
-                </p>
+<main id="main">
 
-                <h1 class="hero__title" id="hero__title">
-                    Build Your IT Skills Online ♡
-                </h1>
+    <!-- HERO SECTION -->
+    <section class="hero">
 
-                <p class="hero__description">
-                    Learn from industry experts, work on real projects,
-                    and grow your career in the tech world.
-                </p>
+        <div class="hero__content">
 
-                <div class="hero__actions">
-                    <a class="button button--primary" href="courses.html">
-                        Browse Courses →
-                    </a>
-                    <a class="button button--secondary"
-                       href="#why-choose-us">
-                        Learn More
-                    </a>
-                </div>
-            </div>
+            <p class="hero__tag">
+                Learn · Practice · Grow ♡
+            </p>
 
-            <figure class="hero__media">
-                <picture>
-                    <source
-                        media="(max-width: 767px)"
-                        srcset="assets/img/hero-mobile.png"
-                    >
-                    <img
-                        class="hero__image"
-                        src="assets/img/hero-desktop.png"
-                        srcset="
-                            assets/img/hero-mobile.png 312w,
-                            assets/img/hero-desktop.png 811w
-                        "
-                        sizes="(max-width: 767px) 100vw, 50vw"
-                        width="811"
-                        height="302"
-                        alt="Student learning programming on a laptop"
-                        fetchpriority="high"
-                    >
-                </picture>
-            </figure>
-        </section>
+            <h1 class="hero__title">
+                Build Your <span>IT</span> Skills<br>
+                Online <span class="hero__heart">♡</span>
+            </h1>
 
-        <!-- Statistics -->
-        <section class="statistics"
-                 aria-label="Platform statistics">
-            <ul class="statistics__list">
-                <li class="statistics__item">
-                    <span class="statistics__icon" aria-hidden="true">♧</span>
-                    <p class="statistics__value">120+</p>
-                    <p class="statistics__label">Courses</p>
-                </li>
+            <p class="hero__description">
+                Learn from industry experts, work on real projects,
+                and grow your career in the tech world.
+            </p>
 
-                <li class="statistics__item">
-                    <span class="statistics__icon" aria-hidden="true">♙</span>
-                    <p class="statistics__value">50+</p>
-                    <p class="statistics__label">Instructors</p>
-                </li>
+            <div class="hero__actions">
+                <a class="button button--primary" href="courses.html">
+                    Browse Courses →
+                </a>
 
-                <li class="statistics__item">
-                    <span class="statistics__icon" aria-hidden="true">☆</span>
-                    <p class="statistics__value">4.8</p>
-                    <p class="statistics__label">Average Rating</p>
-                </li>
-
-                <li class="statistics__item">
-                    <span class="statistics__icon" aria-hidden="true">◎</span>
-                    <p class="statistics__value">10,000+</p>
-                    <p class="statistics__label">Students</p>
-                </li>
-            </ul>
-        </section>
-
-        <!-- Popular Categories -->
-        <section class="categories"
-                 aria-labelledby="categories__title">
-            <div class="section-heading">
-                <h2 class="section-heading__title"
-                    id="categories__title">
-                    Popular Categories ♡
-                </h2>
-
-                <a class="section-heading__link" href="courses.html">
-                    View All Courses →
+                <a class="button button--secondary" href="#benefits">
+                    Learn More
                 </a>
             </div>
 
-            <ul class="categories__list">
-                <li class="categories__item">
-                    <article class="category-card">
-                        <span class="category-card__icon"
-                              aria-hidden="true">&lt;/&gt;</span>
-                        <div class="category-card__content">
-                            <h3 class="category-card__title">
-                                Web Development
-                            </h3>
-                            <p class="category-card__description">
-                                HTML, CSS, JavaScript
-                            </p>
-                        </div>
-                    </article>
-                </li>
+        </div>
 
-                <li class="categories__item">
-                    <article class="category-card">
-                        <span class="category-card__icon"
-                              aria-hidden="true">◉</span>
-                        <div class="category-card__content">
-                            <h3 class="category-card__title">
-                                UI/UX Design
-                            </h3>
-                            <p class="category-card__description">
-                                Figma, Prototyping, UX
-                            </p>
-                        </div>
-                    </article>
-                </li>
+        <div class="hero__media">
+            <img
+                class="hero__image"
+                src="./assets/img/hero-desktop.png"
+                alt="Girl learning programming with a laptop and a cat"
+            >
+        </div>
 
-                <li class="categories__item">
-                    <article class="category-card">
-                        <span class="category-card__icon"
-                              aria-hidden="true">▤</span>
-                        <div class="category-card__content">
-                            <h3 class="category-card__title">
-                                Data Science
-                            </h3>
-                            <p class="category-card__description">
-                                Python, Analysis, AI
-                            </p>
-                        </div>
-                    </article>
-                </li>
+    </section>
 
-                <li class="categories__item">
-                    <article class="category-card">
-                        <span class="category-card__icon"
-                              aria-hidden="true">▣</span>
-                        <div class="category-card__content">
-                            <h3 class="category-card__title">
-                                Programming
-                            </h3>
-                            <p class="category-card__description">
-                                Python, C++, Java
-                            </p>
-                        </div>
-                    </article>
-                </li>
-            </ul>
-        </section>
 
-        <!-- Testimonials and Benefits -->
-        <div class="home-bottom">
+    <!-- STATISTICS -->
+    <section class="statistics" aria-label="Platform statistics">
 
-            <section class="testimonials"
-                     aria-labelledby="testimonials__title">
-                <h2 class="section-heading__title"
-                    id="testimonials__title">
-                    What Our Students Say ♡
-                </h2>
+        <!-- Courses -->
+        <div class="statistics__item">
+            <svg class="statistics__icon" viewBox="0 0 40 40" aria-hidden="true">
+                <path d="M4 13 20 5l16 8-16 8L4 13Z"/>
+                <path d="M10 17v9l10 6 10-6v-9"/>
+                <path d="M36 13v13"/>
+            </svg>
 
-                <article class="testimonial-card">
-                    <picture class="testimonial-card__media">
-                        <source
-                            media="(max-width: 767px)"
-                            srcset="assets/img/student-anna-mobile.png"
-                        >
-                        <img
-                            class="testimonial-card__image"
-                            src="assets/img/student-anna-desktop.png"
-                            srcset="
-                                assets/img/student-anna-mobile.png 72w,
-                                assets/img/student-anna-desktop.png 86w
-                            "
-                            sizes="(max-width: 767px) 72px, 86px"
-                            width="86"
-                            height="87"
-                            alt="Anna K., course student"
-                            loading="lazy"
-                        >
-                    </picture>
+            <div class="statistics__content">
+                <strong class="statistics__value">120+</strong>
+                <span class="statistics__label">Courses</span>
+            </div>
+        </div>
 
-                    <div class="testimonial-card__content">
-                        <blockquote class="testimonial-card__quote">
-                            <p>
-                                "Great courses and amazing instructors!
-                                I improved my skills a lot and got my first IT job."
-                            </p>
-                        </blockquote>
+        <!-- Instructors -->
+        <div class="statistics__item">
+            <svg class="statistics__icon statistics__icon--filled" viewBox="0 0 40 40" aria-hidden="true">
+                <circle cx="20" cy="12" r="6"/>
+                <circle cx="9" cy="16" r="4"/>
+                <circle cx="31" cy="16" r="4"/>
+                <path d="M8 32c0-6 5-10 12-10s12 4 12 10v2H8v-2Z"/>
+                <path d="M2 32c0-5 3-8 8-9M38 32c0-5-3-8-8-9"/>
+            </svg>
 
-                        <p class="testimonial-card__author">Anna K.</p>
+            <div class="statistics__content">
+                <strong class="statistics__value">50+</strong>
+                <span class="statistics__label">Instructors</span>
+            </div>
+        </div>
 
-                        <p class="testimonial-card__rating"
-                           aria-label="5 out of 5 stars">
-                            <span aria-hidden="true">★★★★★</span>
+        <!-- Rating -->
+        <div class="statistics__item">
+            <svg class="statistics__icon" viewBox="0 0 40 40" aria-hidden="true">
+                <path d="m20 3 5.2 11 12 1.5-8.8 8.2 2.3 12-10.7-5.8L9.3 35l2.3-12L2.8 15.5l12-1.5L20 3Z"/>
+            </svg>
+
+            <div class="statistics__content">
+                <strong class="statistics__value">4.8</strong>
+                <span class="statistics__label">Average Rating</span>
+            </div>
+        </div>
+
+        <!-- Students -->
+        <div class="statistics__item">
+            <svg class="statistics__icon" viewBox="0 0 40 40" aria-hidden="true">
+                <circle cx="20" cy="20" r="16"/>
+                <circle cx="20" cy="15" r="5"/>
+                <path d="M10 31c1-6 5-9 10-9s9 3 10 9"/>
+            </svg>
+
+            <div class="statistics__content">
+                <strong class="statistics__value">10,000+</strong>
+                <span class="statistics__label">Students</span>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- POPULAR CATEGORIES -->
+    <section class="categories">
+
+        <div class="section-heading">
+            <h2 class="section-heading__title">
+                Popular Categories ♡
+            </h2>
+
+            <a class="section-heading__link" href="courses.html">
+                View All Courses →
+            </a>
+        </div>
+
+        <div class="categories__list">
+
+            <!-- Web Development -->
+            <a class="category-card" href="courses.html">
+
+                <svg class="category-card__icon" viewBox="0 0 48 48" aria-hidden="true">
+                    <path d="m16 12-12 12 12 12"/>
+                    <path d="m32 12 12 12-12 12"/>
+                    <path d="m28 7-8 34"/>
+                </svg>
+
+                <div class="category-card__content">
+                    <h3 class="category-card__title">Web Development</h3>
+                    <p class="category-card__description">HTML, CSS, JavaScript</p>
+                </div>
+
+            </a>
+
+            <!-- UI/UX Design -->
+            <a class="category-card" href="courses.html">
+
+                <svg class="category-card__icon category-card__icon--filled" viewBox="0 0 48 48" aria-hidden="true">
+                    <path d="M24 4a20 20 0 1 0 0 40h3a5 5 0 0 0 0-10h-2a3 3 0 0 1 0-6h5a10 10 0 0 0 10-10A14 14 0 0 0 24 4Z"/>
+                    <circle cx="14" cy="19" r="2" class="icon-cutout"/>
+                    <circle cx="21" cy="12" r="2" class="icon-cutout"/>
+                    <circle cx="30" cy="13" r="2" class="icon-cutout"/>
+                    <circle cx="35" cy="21" r="2" class="icon-cutout"/>
+                </svg>
+
+                <div class="category-card__content">
+                    <h3 class="category-card__title">UI/UX Design</h3>
+                    <p class="category-card__description">Figma, Prototyping, UX</p>
+                </div>
+
+            </a>
+
+            <!-- Data Science -->
+            <a class="category-card" href="courses.html">
+
+                <svg class="category-card__icon" viewBox="0 0 48 48" aria-hidden="true">
+                    <ellipse cx="24" cy="10" rx="18" ry="7"/>
+                    <path d="M6 10v28c0 4 8 7 18 7s18-3 18-7V10"/>
+                    <path d="M6 24c0 4 8 7 18 7s18-3 18-7"/>
+                </svg>
+
+                <div class="category-card__content">
+                    <h3 class="category-card__title">Data Science</h3>
+                    <p class="category-card__description">Python, Analysis, AI</p>
+                </div>
+
+            </a>
+
+            <!-- Programming -->
+            <a class="category-card" href="courses.html">
+
+                <svg class="category-card__icon" viewBox="0 0 48 48" aria-hidden="true">
+                    <rect x="4" y="5" width="40" height="29" rx="3"/>
+                    <path d="M24 34v8M15 42h18"/>
+                </svg>
+
+                <div class="category-card__content">
+                    <h3 class="category-card__title">Programming</h3>
+                    <p class="category-card__description">Python, C++, Java</p>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- TESTIMONIALS AND BENEFITS -->
+    <section class="home-bottom">
+
+        <!-- TESTIMONIAL -->
+        <div class="testimonials">
+
+            <h2 class="section-heading__title">
+                What Our Students Say ♡
+            </h2>
+
+            <article class="testimonial-card">
+
+                <img
+                    class="testimonial-card__image"
+                    src="./assets/img/student-anna-desktop.png"
+                    alt="Anna K."
+                >
+
+                <div class="testimonial-card__content">
+
+                    <p class="testimonial-card__quote">
+                        "Great courses and amazing instructors!
+                        I improved my skills a lot and got my first IT job."
+                    </p>
+
+                    <div class="testimonial-card__info">
+                        <strong class="testimonial-card__author">Anna K.</strong>
+
+                        <span class="testimonial-card__rating">★★★★★</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- BENEFITS -->
+        <div class="benefits" id="benefits">
+
+            <h2 class="section-heading__title">
+                Why Choose Us? ♡
+            </h2>
+
+            <div class="benefits__list">
+
+                <!-- Expert Instructors -->
+                <article class="benefits__item">
+
+                    <svg class="benefits__icon" viewBox="0 0 48 48" aria-hidden="true">
+                        <circle cx="24" cy="12" r="8"/>
+                        <path d="M16 20h16l-2 17H18l-2-17Z"/>
+                        <path d="M24 20v17M19 26h10M18 32h12"/>
+                        <path d="m18 37-4 8 10-5 10 5-4-8"/>
+                    </svg>
+
+                    <div class="benefits__content">
+                        <h3 class="benefits__title">Expert Instructors</h3>
+                        <p class="benefits__description">
+                            Learn from industry professionals.
                         </p>
                     </div>
+
                 </article>
-            </section>
 
-            <section class="benefits"
-                     id="why-choose-us"
-                     aria-labelledby="benefits__title">
-                <h2 class="section-heading__title"
-                    id="benefits__title">
-                    Why Choose Us? ♡
-                </h2>
+                <!-- Practical Skills -->
+                <article class="benefits__item">
 
-                <ul class="benefits__list">
-                    <li class="benefits__item">
-                        <span class="benefits__icon"
-                              aria-hidden="true">♧</span>
-                        <div class="benefits__content">
-                            <h3 class="benefits__title">
-                                Expert Instructors
-                            </h3>
-                            <p class="benefits__description">
-                                Learn from industry professionals.
-                            </p>
-                        </div>
-                    </li>
+                    <svg class="benefits__icon benefits__icon--filled" viewBox="0 0 48 48" aria-hidden="true">
+                        <path d="m24 4 21 10-21 10L3 14 24 4Z"/>
+                        <path d="m3 22 21 10 21-10" />
+                        <path d="m3 30 21 10 21-10"/>
+                    </svg>
 
-                    <li class="benefits__item">
-                        <span class="benefits__icon"
-                              aria-hidden="true">▰</span>
-                        <div class="benefits__content">
-                            <h3 class="benefits__title">
-                                Practical Skills
-                            </h3>
-                            <p class="benefits__description">
-                                Real projects and hands-on practice.
-                            </p>
-                        </div>
-                    </li>
+                    <div class="benefits__content">
+                        <h3 class="benefits__title">Practical Skills</h3>
+                        <p class="benefits__description">
+                            Real projects and hands-on practice.
+                        </p>
+                    </div>
 
-                    <li class="benefits__item">
-                        <span class="benefits__icon"
-                              aria-hidden="true">◷</span>
-                        <div class="benefits__content">
-                            <h3 class="benefits__title">
-                                Flexible Learning
-                            </h3>
-                            <p class="benefits__description">
-                                Study anytime, anywhere.
-                            </p>
-                        </div>
-                    </li>
-                </ul>
-            </section>
+                </article>
+
+                <!-- Flexible Learning -->
+                <article class="benefits__item">
+
+                    <svg class="benefits__icon" viewBox="0 0 48 48" aria-hidden="true">
+                        <circle cx="24" cy="24" r="20"/>
+                        <path d="M24 10v15l11 7"/>
+                    </svg>
+
+                    <div class="benefits__content">
+                        <h3 class="benefits__title">Flexible Learning</h3>
+                        <p class="benefits__description">
+                            Study anytime, anywhere.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
         </div>
-    </main>
 
-    <footer class="footer">
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer__container">
+
         <a class="footer__brand" href="index.html">
             Online IT Courses Catalog ♡
         </a>
 
-        <nav class="footer__nav" aria-label="Footer navigation">
-            <ul class="footer__list">
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="course-details.html">Course Details</a></li>
-                <li><a href="enrollment.html">Enrollment</a></li>
-            </ul>
+        <nav class="footer__navigation" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="course-details.html">Course Details</a>
+            <a href="enrollment.html">Enrollment</a>
         </nav>
 
         <p class="footer__copyright">
-            &copy; 2026 Online IT Courses Catalog. All rights reserved.
+            © 2026 Online IT Courses Catalog. All rights reserved.
         </p>
-    </footer>
+
+    </div>
+
+</footer>
+
 </body>
 </html>

@@ -1,0 +1,18 @@
+@use "../abstracts" as *;
+
+.container {
+  width: min(100% - 80px, 1440px);
+  margin-inline: auto;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+}
+
+@media (max-width: 390px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+}

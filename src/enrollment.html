@@ -3,483 +3,490 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta
-        name="description"
-        content="Enroll in the Complete Web Development Bootcamp and start learning online."
-    >
+
     <title>Enrollment | Online IT Courses Catalog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles/main.scss">
 </head>
 
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<body class="enrollment-page">
 
-    <header class="header">
-        <a class="header__brand" href="index.html"
-           aria-label="Online IT Courses Catalog — Home">
-            <span class="header__title">Online IT Courses Catalog ♡</span>
-            <span class="header__subtitle">Online Learning Platform ♡</span>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header__container">
+
+        <a class="header__brand" href="index.html">
+            <span class="header__logo">
+                Online <span>IT</span> Courses Catalog ♡
+            </span>
+
+            <span class="header__subtitle">
+                Online Learning Platform ♡
+            </span>
         </a>
 
-        <nav class="nav" aria-label="Main navigation">
-            <ul class="nav__list">
-                <li class="nav__item">
-                    <a class="nav__link" href="index.html">Home</a>
+        <nav class="navigation" aria-label="Main navigation">
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="navigation__link" href="index.html">Home</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="courses.html">Courses</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="courses.html">Courses</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="course-details.html">Course Details</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="course-details.html">Course Details</a>
                 </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="enrollment.html"
-                       aria-current="page">Enrollment</a>
-                </li>
-            </ul>
-        </nav>
 
-        <div class="header__actions">
-            <button class="header__icon-button" type="button"
-                    aria-label="Search">
-                <span aria-hidden="true">⌕</span>
-            </button>
-            <button class="header__icon-button" type="button"
-                    aria-label="Notifications">
-                <span aria-hidden="true">♧</span>
-            </button>
-            <button class="header__icon-button" type="button"
-                    aria-label="User profile">
-                <span aria-hidden="true">◎</span>
-            </button>
-        </div>
-    </header>
-
-    <main id="main">
-
-        <!-- Enrollment Hero -->
-        <section class="enrollment-hero"
-                 aria-labelledby="enrollment-hero__title">
-
-            <div class="enrollment-hero__content">
-                <p class="enrollment-hero__tag">
-                    Start Your Learning Journey ♡
-                </p>
-
-                <h1 class="enrollment-hero__title"
-                    id="enrollment-hero__title">
-                    Enroll in the Course
-                </h1>
-
-                <p class="enrollment-hero__description">
-                    Complete the form below to join our online learning community.
-                </p>
-            </div>
-
-            <figure class="enrollment-hero__media">
-                <picture>
-                    <source
-                        media="(max-width: 767px)"
-                        srcset="assets/img/enrollment-hero-mobile.png"
-                    >
-                    <img
-                        class="enrollment-hero__image"
-                        src="assets/img/enrollment-hero-desktop.png"
-                        srcset="
-                            assets/img/enrollment-hero-mobile.png 306w,
-                            assets/img/enrollment-hero-desktop.png 623w
-                        "
-                        sizes="(max-width: 767px) 100vw, 50vw"
-                        width="623"
-                        height="234"
-                        alt="Illustration for online course enrollment"
-                        fetchpriority="high"
-                    >
-                </picture>
-            </figure>
-        </section>
-
-        <!-- Enrollment Layout -->
-        <div class="enrollment-layout">
-
-            <!-- Enrollment Form -->
-            <section class="enrollment-form-section"
-                     aria-labelledby="enrollment-form__title">
-
-                <h2 class="enrollment-form-section__title"
-                    id="enrollment-form__title">
-                    Enrollment Form
-                </h2>
-
-                <form class="enrollment-form"
-                      action="enrollment.html"
-                      method="post">
-
-                    <!-- Personal Information -->
-                    <fieldset class="enrollment-form__group">
-                        <legend class="enrollment-form__legend">
-                            Personal Information
-                        </legend>
-
-                        <div class="form-field">
-                            <label class="form-field__label"
-                                   for="first-name">
-                                First Name
-                            </label>
-
-                            <input
-                                class="form-field__input"
-                                id="first-name"
-                                name="firstName"
-                                type="text"
-                                placeholder="Enter your first name"
-                                required
-                                minlength="2"
-                                maxlength="40"
-                                autocomplete="given-name"
-                            >
-                        </div>
-
-                        <div class="form-field">
-                            <label class="form-field__label"
-                                   for="last-name">
-                                Last Name
-                            </label>
-
-                            <input
-                                class="form-field__input"
-                                id="last-name"
-                                name="lastName"
-                                type="text"
-                                placeholder="Enter your last name"
-                                required
-                                minlength="2"
-                                maxlength="40"
-                                autocomplete="family-name"
-                            >
-                        </div>
-
-                        <div class="form-field">
-                            <label class="form-field__label"
-                                   for="email">
-                                Email Address
-                            </label>
-
-                            <input
-                                class="form-field__input"
-                                id="email"
-                                name="email"
-                                type="email"
-                                placeholder="example@email.com"
-                                required
-                                autocomplete="email"
-                                aria-describedby="email-hint"
-                            >
-
-                            <p class="form-field__hint" id="email-hint">
-                                We will send your enrollment confirmation to this email.
-                            </p>
-                        </div>
-                    </fieldset>
-
-                    <!-- Account Information -->
-                    <fieldset class="enrollment-form__group">
-                        <legend class="enrollment-form__legend">
-                            Account Information
-                        </legend>
-
-                        <div class="form-field">
-                            <label class="form-field__label"
-                                   for="password">
-                                Password
-                            </label>
-
-                            <input
-                                class="form-field__input"
-                                id="password"
-                                name="password"
-                                type="password"
-                                placeholder="Create a password"
-                                required
-                                minlength="8"
-                                maxlength="64"
-                                autocomplete="new-password"
-                            >
-                        </div>
-
-                        <div class="form-field">
-                            <label class="form-field__label"
-                                   for="confirm-password">
-                                Confirm Password
-                            </label>
-
-                            <input
-                                class="form-field__input"
-                                id="confirm-password"
-                                name="confirmPassword"
-                                type="password"
-                                placeholder="Confirm your password"
-                                required
-                                minlength="8"
-                                maxlength="64"
-                                autocomplete="new-password"
-                            >
-                        </div>
-                    </fieldset>
-
-                    <!-- Course Selection -->
-                    <fieldset class="enrollment-form__group">
-                        <legend class="enrollment-form__legend">
-                            Course Selection
-                        </legend>
-
-                        <div class="form-field">
-                            <label class="form-field__label"
-                                   for="selected-course">
-                                Select Course
-                            </label>
-
-                            <select
-                                class="form-field__select"
-                                id="selected-course"
-                                name="course"
-                                required
-                            >
-                                <option value="" selected disabled>
-                                    Choose a course
-                                </option>
-                                <option value="web-development">
-                                    Complete Web Development Bootcamp
-                                </option>
-                                <option value="ui-ux-design">
-                                    UI/UX Design with Figma
-                                </option>
-                                <option value="data-science">
-                                    Data Science Fundamentals
-                                </option>
-                                <option value="python">
-                                    Python for Beginners
-                                </option>
-                                <option value="cpp">
-                                    C++ Essentials
-                                </option>
-                                <option value="ai">
-                                    Introduction to AI &amp; Machine Learning
-                                </option>
-                            </select>
-                        </div>
-                    </fieldset>
-
-                    <!-- Payment Method -->
-                    <fieldset class="enrollment-form__group">
-                        <legend class="enrollment-form__legend">
-                            Payment Method
-                        </legend>
-
-                        <div class="payment-methods">
-                            <div class="payment-methods__option">
-                                <input
-                                    id="payment-card"
-                                    name="paymentMethod"
-                                    type="radio"
-                                    value="card"
-                                    required
-                                >
-                                <label for="payment-card">
-                                    Credit / Debit Card
-                                </label>
-                            </div>
-
-                            <div class="payment-methods__option">
-                                <input
-                                    id="payment-paypal"
-                                    name="paymentMethod"
-                                    type="radio"
-                                    value="paypal"
-                                >
-                                <label for="payment-paypal">
-                                    PayPal
-                                </label>
-                            </div>
-
-                            <div class="payment-methods__option">
-                                <input
-                                    id="payment-apple"
-                                    name="paymentMethod"
-                                    type="radio"
-                                    value="apple-pay"
-                                >
-                                <label for="payment-apple">
-                                    Apple Pay
-                                </label>
-                            </div>
-                        </div>
-                    </fieldset>
-
-                    <!-- Terms -->
-                    <div class="form-field form-field--checkbox">
-                        <input
-                            class="form-field__checkbox"
-                            id="terms"
-                            name="terms"
-                            type="checkbox"
-                            value="accepted"
-                            required
-                        >
-
-                        <label class="form-field__label"
-                               for="terms">
-                            I agree to the
-                            <a href="#terms-information">
-                                Terms of Service
-                            </a>
-                            and
-                            <a href="#privacy-information">
-                                Privacy Policy
-                            </a>.
-                        </label>
-                    </div>
-
-                    <!-- Submit -->
-                    <button
-                        class="button button--primary enrollment-form__submit"
-                        type="submit">
-                        Enroll Now ♡
-                    </button>
-
-                </form>
-            </section>
-
-            <!-- Order Summary -->
-            <aside class="enrollment-summary"
-                   aria-labelledby="enrollment-summary__title">
-
-                <h2 class="enrollment-summary__title"
-                    id="enrollment-summary__title">
-                    Order Summary
-                </h2>
-
-                <article class="enrollment-course">
-                    <figure class="enrollment-course__media">
-                        <picture>
-                            <source
-                                media="(max-width: 767px)"
-                                srcset="assets/img/course-web-mobile.png"
-                            >
-                            <img
-                                class="enrollment-course__image"
-                                src="assets/img/course-web-desktop.png"
-                                srcset="
-                                    assets/img/course-web-mobile.png 152w,
-                                    assets/img/course-web-desktop.png 301w
-                                "
-                                sizes="(max-width: 767px) 152px, 301px"
-                                width="301"
-                                height="113"
-                                alt=""
-                                loading="lazy"
-                            >
-                        </picture>
-                    </figure>
-
-                    <div class="enrollment-course__content">
-                        <h3 class="enrollment-course__title">
-                            Complete Web Development Bootcamp
-                        </h3>
-
-                        <p class="enrollment-course__category">
-                            Web Development
-                        </p>
-
-                        <p class="enrollment-course__duration">
-                            42 hours · Beginner
-                        </p>
-                    </div>
-                </article>
-
-                <dl class="order-summary">
-                    <div class="order-summary__row">
-                        <dt>Course Price</dt>
-                        <dd>$69.99</dd>
-                    </div>
-
-                    <div class="order-summary__row">
-                        <dt>Discount</dt>
-                        <dd>-$20.00</dd>
-                    </div>
-
-                    <div class="order-summary__row order-summary__row--total">
-                        <dt>Total</dt>
-                        <dd>$49.99</dd>
-                    </div>
-                </dl>
-
-                <figure class="enrollment-summary__media">
-                    <picture>
-                        <source
-                            media="(max-width: 767px)"
-                            srcset="assets/img/enrollment-books-mobile.png"
-                        >
-                        <img
-                            class="enrollment-summary__image"
-                            src="assets/img/enrollment-books-desktop.png"
-                            srcset="
-                                assets/img/enrollment-books-mobile.png 145w,
-                                assets/img/enrollment-books-desktop.png 296w
-                            "
-                            sizes="(max-width: 767px) 145px, 296px"
-                            width="296"
-                            height="197"
-                            alt=""
-                            loading="lazy"
-                        >
-                    </picture>
-                </figure>
-
-                <p class="enrollment-summary__note">
-                    Secure enrollment. Your personal information is protected.
-                </p>
-            </aside>
-        </div>
-
-        <!-- Legal Information -->
-        <section class="enrollment-information"
-                 aria-label="Legal information">
-
-            <h2 id="terms-information">Terms of Service</h2>
-            <p>
-                By enrolling, you agree to use the course materials
-                for personal educational purposes.
-            </p>
-
-            <h2 id="privacy-information">Privacy Policy</h2>
-            <p>
-                Your personal information is used to manage your enrollment
-                and provide access to learning materials.
-            </p>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <a class="footer__brand" href="index.html">
-            Online IT Courses Catalog ♡
-        </a>
-
-        <nav class="footer__nav" aria-label="Footer navigation">
-            <ul class="footer__list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="course-details.html">Course Details</a></li>
-                <li>
-                    <a href="enrollment.html" aria-current="page">
+                <li class="navigation__item">
+                    <a class="navigation__link navigation__link--active"
+                       href="enrollment.html">
                         Enrollment
                     </a>
                 </li>
             </ul>
         </nav>
 
-        <p class="footer__copyright">
-            &copy; 2026 Online IT Courses Catalog. All rights reserved.
-        </p>
-    </footer>
+        <div class="header__actions">
+
+            <button class="header__icon-button" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="7.2"></circle>
+                    <path d="m16 16 5 5"></path>
+                </svg>
+            </button>
+
+            <button class="header__icon-button" type="button" aria-label="Notifications">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"></path>
+                    <path d="M10 21h4"></path>
+                </svg>
+            </button>
+
+            <button class="header__icon-button" type="button" aria-label="User profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <circle cx="12" cy="9" r="3"></circle>
+                    <path d="M6.5 19c.8-3 2.7-4.5 5.5-4.5s4.7 1.5 5.5 4.5"></path>
+                </svg>
+            </button>
+
+        </div>
+    </div>
+</header>
+
+
+<main id="main" class="enrollment">
+
+    <!-- HERO -->
+    <section class="enrollment-hero">
+
+        <div class="enrollment-hero__image-wrapper">
+            <img
+                class="enrollment-hero__image"
+                src="./assets/img/enrollment-hero-desktop.png"
+                alt="Cute web development illustration with a laptop and a cat"
+            >
+        </div>
+
+        <div class="enrollment-hero__content">
+
+            <span class="enrollment-hero__tag">
+                Enrollment
+            </span>
+
+            <h1 class="enrollment-hero__title">
+                Enroll in the Course
+            </h1>
+
+            <p class="enrollment-hero__description">
+                Complete the form below to get access to
+                Complete Web Development Bootcamp.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="enrollment__layout">
+
+        <!-- ENROLLMENT FORM -->
+        <section class="enrollment-form-card">
+
+            <div class="enrollment-form-card__heading">
+
+                <svg class="enrollment-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 2h9l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path>
+                    <path d="M15 2v6h5"></path>
+                    <path d="M8 13h8"></path>
+                    <path d="M8 17h8"></path>
+                </svg>
+
+                <div>
+                    <h2>Enrollment Form</h2>
+                    <p>Fill in your details and choose a payment method.</p>
+                </div>
+
+            </div>
+
+
+            <form class="enrollment-form">
+
+                <!-- FIRST AND LAST NAME -->
+                <div class="enrollment-form__row">
+
+                    <div class="enrollment-form__field">
+                        <label for="first-name">
+                            First Name <span>*</span>
+                        </label>
+
+                        <div class="enrollment-form__input-wrapper">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="8" r="4"></circle>
+                                <path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path>
+                            </svg>
+
+                            <input
+                                type="text"
+                                id="first-name"
+                                name="firstName"
+                                placeholder="Enter your first name"
+                                required
+                            >
+
+                        </div>
+                    </div>
+
+
+                    <div class="enrollment-form__field">
+                        <label for="last-name">
+                            Last Name <span>*</span>
+                        </label>
+
+                        <div class="enrollment-form__input-wrapper">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="8" r="4"></circle>
+                                <path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path>
+                            </svg>
+
+                            <input
+                                type="text"
+                                id="last-name"
+                                name="lastName"
+                                placeholder="Enter your last name"
+                                required
+                            >
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="enrollment-form__field enrollment-form__field--full">
+
+                    <label for="email">
+                        Email Address <span>*</span>
+                    </label>
+
+                    <div class="enrollment-form__input-wrapper">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m3 6 9 7 9-7"></path>
+                        </svg>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- PASSWORDS -->
+                <div class="enrollment-form__row">
+
+                    <div class="enrollment-form__field">
+
+                        <label for="password">
+                            Password <span>*</span>
+                        </label>
+
+                        <div class="enrollment-form__input-wrapper">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+                                <path d="M7 10V7a5 5 0 0 1 10 0v3"></path>
+                            </svg>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Create a password"
+                                required
+                            >
+
+                            <button class="enrollment-form__toggle-password"
+                                    type="button"
+                                    aria-label="Show password">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="enrollment-form__field">
+
+                        <label for="confirm-password">
+                            Confirm Password <span>*</span>
+                        </label>
+
+                        <div class="enrollment-form__input-wrapper">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+                                <path d="M7 10V7a5 5 0 0 1 10 0v3"></path>
+                            </svg>
+
+                            <input
+                                type="password"
+                                id="confirm-password"
+                                name="confirmPassword"
+                                placeholder="Repeat your password"
+                                required
+                            >
+
+                            <button class="enrollment-form__toggle-password"
+                                    type="button"
+                                    aria-label="Show password">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PAYMENT METHOD -->
+                <fieldset class="enrollment-form__payment">
+
+                    <legend>
+                        Payment Method <span>*</span>
+                    </legend>
+
+                    <div class="enrollment-form__payment-options">
+
+                        <label class="payment-option payment-option--active">
+
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="card"
+                                checked
+                            >
+
+                            <span class="payment-option__radio"></span>
+
+                            <svg class="payment-option__icon"
+                                 viewBox="0 0 24 24"
+                                 aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="M2 9h20"></path>
+                                <path d="M6 15h5"></path>
+                            </svg>
+
+                            <span>Credit / Debit Card</span>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="paypal"
+                            >
+
+                            <span class="payment-option__radio"></span>
+
+                            <span class="payment-option__paypal">P</span>
+
+                            <span>PayPal</span>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="apple-pay"
+                            >
+
+                            <span class="payment-option__radio"></span>
+
+                            <span class="payment-option__apple">●Pay</span>
+
+                            <span>Apple Pay</span>
+
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- TERMS -->
+                <label class="enrollment-form__terms">
+
+                    <input type="checkbox" required>
+
+                    <span class="enrollment-form__checkbox"></span>
+
+                    <span>
+                        I agree to the
+                        <a href="#">Terms of Service</a>
+                        and
+                        <a href="#">Privacy Policy</a><span class="required">*</span>
+                    </span>
+
+                </label>
+
+
+                <!-- SUBMIT -->
+                <button class="enrollment-form__submit" type="submit">
+                    Enroll Now →
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- COURSE SUMMARY -->
+        <aside class="enrollment-summary">
+
+            <h2 class="enrollment-summary__title">
+                Complete Web Development Bootcamp
+            </h2>
+
+            <div class="enrollment-summary__rating">
+                <span>☆</span>
+                4.9 (3,250 reviews)
+            </div>
+
+
+            <div class="enrollment-summary__divider"></div>
+
+
+            <ul class="enrollment-summary__details">
+
+                <li>
+                    <span class="enrollment-summary__icon">▱</span>
+                    <span>Level</span>
+                    <strong>Beginner</strong>
+                </li>
+
+                <li>
+                    <span class="enrollment-summary__icon">◷</span>
+                    <span>Duration</span>
+                    <strong>42 hours</strong>
+                </li>
+
+                <li>
+                    <span class="enrollment-summary__icon">▥</span>
+                    <span>Projects</span>
+                    <strong>5</strong>
+                </li>
+
+                <li>
+                    <span class="enrollment-summary__icon">◎</span>
+                    <span>Language</span>
+                    <strong>English</strong>
+                </li>
+
+            </ul>
+
+
+            <div class="enrollment-summary__total">
+
+                <strong>Total:</strong>
+
+                <div class="enrollment-summary__price">
+                    <span>$49.99</span>
+
+                    <div>
+                        <del>$69.99</del>
+                        <small>-29%</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <img
+                class="enrollment-summary__image"
+                src="./assets/img/enrollment-books-desktop.png"
+                alt="Pink books and a growing plant"
+            >
+
+        </aside>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a class="footer__brand" href="index.html">
+        Online IT Courses Catalog ♡
+    </a>
+
+    <nav class="footer__navigation" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="course-details.html">Course Details</a>
+        <a href="enrollment.html">Enrollment</a>
+    </nav>
+
+    <p class="footer__copyright">
+        © 2026 Online IT Courses Catalog. All rights reserved.
+    </p>
+
+</footer>
+
 </body>
 </html>

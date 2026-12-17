@@ -1,0 +1,67 @@
+@use "../abstracts" as abs;
+
+// Загальні SVG-іконки
+.statistics__icon,
+.category-card__icon,
+.benefits__icon {
+  display: block;
+  flex-shrink: 0;
+  color: abs.$color-accent;
+
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+// Іконки статистики
+.statistics__icon {
+  width: 40px;
+  height: 40px;
+}
+
+.statistics__icon--filled {
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+// Іконки категорій
+.category-card__icon {
+  width: 48px;
+  height: 48px;
+  stroke-width: 2;
+}
+
+.category-card__icon--filled {
+  fill: currentColor;
+}
+
+.category-card__icon .icon-cutout {
+  fill: #fff;
+  stroke: none;
+}
+
+// Іконки переваг
+.benefits__icon {
+  width: 48px;
+  height: 48px;
+  stroke-width: 1.7;
+}
+
+.benefits__icon--filled {
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+// Іконки в шапці
+.header__icon-button svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

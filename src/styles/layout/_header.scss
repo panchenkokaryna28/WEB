@@ -1,0 +1,155 @@
+@use "../abstracts" as abs;
+
+// ========================================
+// HEADER
+// ========================================
+
+.header {
+  width: 100%;
+  padding: 18px 3.5% 12px;
+  background-color: abs.$color-background;
+
+  &__container {
+    width: 100%;
+    max-width: 1440px;
+    min-height: 76px;
+    margin: 0 auto;
+    padding: 10px 32px;
+
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 24px;
+
+    background-color: abs.$color-surface;
+    border: 2px solid abs.$color-border;
+    border-radius: 24px;
+  }
+
+  // LOGO
+
+  &__brand {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+  }
+
+  &__logo {
+    color: abs.$color-text;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    span {
+      color: abs.$color-accent;
+    }
+  }
+
+  &__subtitle {
+    margin-top: 4px;
+    color: abs.$color-accent;
+    font-size: 15px;
+    font-weight: 400;
+  }
+
+  // ICONS
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+  }
+
+  &__icon-button {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: abs.$color-accent;
+
+    svg {
+      display: block;
+      width: 30px;
+      height: 30px;
+
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    &:hover {
+      color: abs.$color-primary-dark;
+    }
+
+    &:focus-visible {
+      outline: 2px solid abs.$color-accent;
+      outline-offset: 3px;
+      border-radius: 50%;
+    }
+  }
+}
+
+// ========================================
+// RESPONSIVE
+// ========================================
+
+@media (max-width: 1100px) {
+  .header {
+    &__container {
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+    }
+
+    &__actions {
+      grid-column: 2;
+      grid-row: 1;
+    }
+  }
+
+  .navigation {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 10px;
+
+    &__container {
+      grid-template-columns: 1fr;
+      justify-items: center;
+      padding: 16px;
+      gap: 14px;
+    }
+
+    &__brand {
+      align-items: center;
+      text-align: center;
+    }
+
+    &__logo {
+      font-size: 19px;
+    }
+
+    &__actions {
+      grid-column: 1;
+      grid-row: auto;
+    }
+  }
+
+  .navigation {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
